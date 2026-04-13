@@ -1,8 +1,8 @@
-class awslogin < Formula
+class Awslogin < Formula
   desc "AWS Connection Manager"
   homepage "https://github.com/faustobranco/awslogin"
-  url "https://github.com/faustobranco/awslogin/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "c02b4c18f95bb02c3703bcf6e01cba12df7e547d63226b8f7d8cbbaeaa78f812"
+  url "https://github.com/faustobranco/awslogin/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "ac210e63750a9ed19c22b857a8833e22ec65fbdd1f450e18cbedecf943868522"
   license "MIT"
 
   depends_on "go" => :build
