@@ -1,8 +1,8 @@
 class Pssql < Formula
   desc "PostgreSQL Connection Manager"
   homepage "https://github.com/faustobranco/pssql"
-  url "https://github.com/faustobranco/pssql/archive/refs/tags/v1.1.3.tar.gz"
-  sha256 "e39349b3c8cece65ccdbde77eed79f77f3c37cb2bb6d3193ab4a07c1b8213246"
+  url "https://github.com/faustobranco/pssql/archive/refs/tags/v1.1.4.tar.gz"
+  sha256 "770ca9912e0a7572022205754e42f5ff6093abad9f01e063753c6b4a5e3ff324"
   license "MIT"
 
   depends_on "go" => :build
