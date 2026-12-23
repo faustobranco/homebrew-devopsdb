@@ -1,8 +1,8 @@
 class Cttx < Formula
   desc "Kubernetes Context Manager"
   homepage "https://github.com/faustobranco/cttx"
-  url "https://github.com/faustobranco/cttx/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "a076388fc107d5ede46b06cbb7dc77fcfe88135630f37879eb786a9ba5c5d669"
+  url "https://github.com/faustobranco/cttx/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "55960f7dce488e35365f568b47637f9202499d8fdab62772048b092e285d0514"
   license "MIT"
 
   depends_on "go" => :build
